@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hp.apotheosisjs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "apotheosisjs.refmap.json",
+  "mixins": [
+    "AffixRegistryMixin",
+    "ApothEnchantmentMenuMixin",
+    "ApothSpawnerBlockMixin",
+    "ApothSpawnerLogicMixin",
+    "AttributeEventsMixin",
+    "AugmentingMenuMixin",
+    "BossEventsMixin",
+    "DataPackEventJSMixin",
+    "EnchLibraryTileMixin",
+    "EnchModuleMixin",
+    "EnchantmentMenuAccessor",
+    "LootCategoryMixin",
+    "ReforgingMenuMixin",
+    "ReforgingResultSlotMixin",
+    "SalvagingMenuMixin",
+    "SalvagingTableTileAccessor"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

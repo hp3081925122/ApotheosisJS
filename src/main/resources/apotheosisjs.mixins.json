@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hp.apotheosisjs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.hp.apotheosisjs.mixin.ApothMixinPlugin",
+  "mixins": [
+    "apotheosis.AffixRegistryMixin",
+    "apotheosis.ApothMobEventsMixin",
+    "apotheosis.AugmentingMenuMixin",
+    "apotheosis.LootCategoryMixin",
+    "apotheosis.ReforgingMenuMixin",
+    "apotheosis.ReforgingResultSlotMixin",
+    "apotheosis.SalvagingMenuMixin",
+    "apotheosis.SalvagingTableTileAccessor",
+    "apotheosis.WorldTierMixin",
+    "apotheosis.WorldTierPayloadMixin",
+    "attributes.AttributeEventsMixin",
+    "enchanting.ApothEnchantmentMenuMixin",
+    "enchanting.EnchLibraryTileMixin",
+    "enchanting.EnchantmentMenuAccessor",
+    "spawners.ApothSpawnerBlockMixin",
+    "spawners.ApothSpawnerLogicMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

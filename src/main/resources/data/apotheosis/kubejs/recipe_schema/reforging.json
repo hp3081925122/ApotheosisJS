@@ -1,0 +1,39 @@
+{
+  "keys": [
+    {
+      "name": "rarity",
+      "role": "other",
+      "type": "id"
+    },
+    {
+      "name": "material_cost",
+      "role": "other",
+      "type": "int",
+      "function_names": ["materialCost"]
+    },
+    {
+      "name": "sigil_cost",
+      "role": "other",
+      "type": "int",
+      "function_names": ["sigilCost"]
+    },
+    {
+      "name": "level_cost",
+      "role": "other",
+      "type": "int",
+      "function_names": ["levelCost"]
+    },
+    {
+      "name": "tables",
+      "role": "other",
+      "type": {
+        "type": "list",
+        "component": "string",
+        "can_write_self": true
+      },
+      "optional": ["apotheosis:reforging_table", "apotheosis:simple_reforging_table"],
+      "always_write": true
+    }
+  ],
+  "unique": ["rarity"]
+}

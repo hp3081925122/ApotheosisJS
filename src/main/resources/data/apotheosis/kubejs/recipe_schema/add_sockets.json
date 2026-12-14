@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "max_sockets",
+      "role": "other",
+      "type": "int",
+      "function_names": ["maxSockets"]
+    }
+  ],
+  "unique": ["input"]
+}

@@ -1,0 +1,28 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "requirements",
+      "role": "other",
+      "type": "apotheosisjs:json_object"
+    },
+    {
+      "name": "max_requirements",
+      "role": "other",
+      "type": "apotheosisjs:json_object",
+      "optional": {},
+      "excluded": true,
+      "function_names": ["maxRequirements"]
+    }
+  ],
+  "unique": ["result"]
+}

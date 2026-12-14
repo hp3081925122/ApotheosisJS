@@ -1,0 +1,18 @@
+{
+  "keys": [
+    {
+      "name": "outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "apotheosisjs:salvaging_output"
+      }
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "apotheosisjs:safe_ingredient"
+    }
+  ],
+  "unique": ["input"]
+}

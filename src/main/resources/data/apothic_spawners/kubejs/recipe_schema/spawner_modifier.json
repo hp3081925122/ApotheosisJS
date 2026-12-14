@@ -1,0 +1,34 @@
+{
+  "keys": [
+    {
+      "name": "mainhand",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "stat_changes",
+      "role": "other",
+      "type": {
+        "type": "list",
+        "component": "apotheosisjs:json_object"
+      },
+      "function_names": ["statChanges"]
+    },
+    {
+      "name": "offhand",
+      "role": "input",
+      "type": "optional_ingredient",
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "consumes_offhand",
+      "role": "other",
+      "type": "boolean",
+      "optional": false,
+      "excluded": true,
+      "function_names": ["consumesOffhand"]
+    }
+  ],
+  "unique": ["mainhand"]
+}

@@ -1,0 +1,48 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "base",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "top",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "sized_ingredient",
+        "min": 0
+      },
+      "optional": [],
+      "always_write": true
+    },
+    {
+      "name": "left",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "sized_ingredient",
+        "min": 0
+      },
+      "optional": [],
+      "always_write": true
+    },
+    {
+      "name": "right",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "sized_ingredient",
+        "min": 0
+      },
+      "optional": [],
+      "always_write": true
+    }
+  ],
+  "unique": ["output"]
+}
